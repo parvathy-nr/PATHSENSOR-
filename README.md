@@ -92,7 +92,3 @@ The deck begins with the problem: obstacles that go unnoticed in low light or wh
 - 🔁 **Multi-purpose use:** Reuse the same design for robots, parking assist, blind-spot warnings and workplace safety.
 - 🎚️ **Smarter alerts:** Vary the beep rate with distance and average several readings to reduce noise.
 ---
-
-## 👥 **Team**
-
-[ARISE]
